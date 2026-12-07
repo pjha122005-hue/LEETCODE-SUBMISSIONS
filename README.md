@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0237-delete-node-in-a-linked-list](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0328-odd-even-linked-list) |
 | [0382-linked-list-random-node](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0382-linked-list-random-node) |
@@ -24,4 +25,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0382-linked-list-random-node) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+## Tree
+|  |
+| ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pjha122005-hue/LEETCODE-SUBMISSIONS/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 <!---LeetCode Topics End-->
